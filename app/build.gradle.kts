@@ -79,6 +79,12 @@ dependencies {
     implementation(libs.logging.interceptor) // Check for the latest version
 
     implementation(libs.androidx.navigation.compose)
+
+    implementation(libs.glide)
+    implementation (libs.compose)
+    kapt(libs.compiler)
+
+
 }
 kapt {
     correctErrorTypes = true
